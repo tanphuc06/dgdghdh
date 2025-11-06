@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop Sport - Cửa hàng thể thao</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/Styles/styles.css" />
+
+  <!-- Font icons (chỉ dùng để hiển thị icon, CDN nhẹ) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa fa-envelope"></i> hello@shopsport.vn</span>
+        <span class="sep">|</span>
+        <span>Miễn phí giao hàng cho đơn trên 1.000.000₫</span>
+      </div>
+      <div class="topbar-right">
+        <div class="socials">
+          <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="youtube"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="auth">
+          <a href="#">Đăng nhập</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-wrap">
+        <!-- nếu có ảnh logo bỏ vào images/logo.png, nếu không thì chữ sẽ hiển thị -->
+        <a href="#" class="logo">
+          <img src="/Images/logo.png" alt="Shop Sport">
+          <span class="logo-text">SHOP <strong>SPORT</strong></span>
+        </a>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li class="active"><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li class="has-dropdown">
+            <a href="#">Pages <i class="fa fa-caret-down caret"></i></a>
+            <ul class="dropdown">
+              <li><a href="#">Chi tiết sản phẩm</a></li>
+              <li><a href="#">Giỏ hàng</a></li>
+              <li><a href="#">Thanh toán</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="hotline">
+          <i class="fa fa-phone"></i>
+          <div>
+            <div class="small">Hotline</div>
+            <div class="big">0909 999 999</div>
+          </div>
+        </div>
+
+        <div class="cart">
+          <a href="#" aria-label="Giỏ hàng"><i class="fa fa-shopping-bag"></i><span class="cart-count">3</span></a>
+        </div>
+
+        <button class="mobile-toggle" aria-label="Mở menu"><i class="fa fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / Hero layout giống OGANI: left categories, center search, right banner -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <!-- left: categories -->
+      <div class="hero-cats">
+        <button class="cats-toggle"><i class="fa fa-bars"></i> Danh mục thể thao</button>
+        <ul class="cats-list">
+          <li><a href="#">Giày</a></li>
+          <li><a href="#">Quần áo</a></li>
+          <li><a href="#">Bóng</a></li>
+          <li><a href="#">Gym & Fitness</a></li>
+          <li><a href="#">Phụ kiện</a></li>
+          <li><a href="#">Dụng cụ ngoài trời</a></li>
+        </ul>
+      </div>
+
+      <!-- center: search -->
+      <div class="hero-search">
+        <div class="search-box">
+          <select class="search-category" aria-label="Danh mục">
+            <option>All Categories</option>
+            <option>Giày</option>
+            <option>Quần áo</option>
+            <option>Bóng</option>
+            <option>Phụ kiện</option>
+          </select>
+          <input type="text" class="search-input" placeholder="Bạn cần gì hôm nay? (ví dụ: giày chạy bộ)" />
+          <button class="search-btn"><i class="fa fa-search"></i> Tìm</button>
+        </div>
+
+        <div class="support">
+          <i class="fa fa-headset"></i>
+          <div>
+            <div class="small">Hỗ trợ</div>
+            <div class="big">24/7</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- right: big banner -->
+      <div class="hero-banner">
+        <div class="banner-card" style="background-image: url('images/banner.jpg');">
+          <div class="banner-text">
+            <span class="sub">AUTHENTIC SPORT</span>
+            <h2>Shop Sport<br /><strong>100% Chính Hãng</strong></h2>
+            <p>Thiết bị & phụ kiện thể thao chất lượng cao</p>
+            <a href="#" class="btn-primary">Mua ngay</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products (sản phẩm nổi bật) -->
+  <section class="featured">
+    <div class="container">
+      <div class="section-head">
+        <h2>Sản phẩm nổi bật</h2>
+        <div class="filters">
+          <button class="active">Tất cả</button>
+          <button>Giày</button>
+          <button>Quần áo</button>
+          <button>Bóng</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="pic"><img src="images/giay.png" alt="Giày Nike"></div>
+          <h3 class="title">Giày Nike Air Zoom</h3>
+          <div class="price">2.000.000₫</div>
+          <div class="actions">
+            <a href="#" class="btn-outline">Chi tiết</a>
+            <a href="#" class="btn-primary">Thêm vào giỏ</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="pic"><img src="images/ao.png" alt="Áo thể thao"></div>
+          <h3 class="title">Áo thể thao Adidas Fit</h3>
+          <div class="price">850.000₫</div>
+          <div class="actions">
+            <a href="#" class="btn-outline">Chi tiết</a>
+            <a href="#" class="btn-primary">Thêm vào giỏ</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="pic"><img src="images/bong.png" alt="Bóng đá"></div>
+          <h3 class="title">Bóng đá FIFA Pro</h3>
+          <div class="price">590.000₫</div>
+          <div class="actions">
+            <a href="#" class="btn-outline">Chi tiết</a>
+            <a href="#" class="btn-primary">Thêm vào giỏ</a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="pic"><img src="images/giay.png" alt="Giày khác"></div>
+          <h3 class="title">Giày chạy bộ Ultra</h3>
+          <div class="price">1.450.000₫</div>
+          <div class="actions">
+            <a href="#" class="btn-outline">Chi tiết</a>
+            <a href="#" class="btn-primary">Thêm vào giỏ</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="col">
+        <h4>Về Shop Sport</h4>
+        <p>Shop Sport — chuyên đồ thể thao chính hãng: Nike, Adidas, Puma, Under Armour. Miễn phí giao hàng & đổi trả 7 ngày.</p>
+      </div>
+
+      <div class="col">
+        <h4>Liên hệ</h4>
+        <ul class="contact-list">
+          <li><i class="fa fa-map-marker-alt"></i> 123 Đường Thể Thao, TP.HCM</li>
+          <li><i class="fa fa-phone"></i> 0909 999 999</li>
+          <li><i class="fa fa-envelope"></i> hello@shopsport.vn</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>Newsletter</h4>
+        <p>Nhận khuyến mãi & sản phẩm mới.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="Nhập email của bạn" />
+          <button class="btn-primary" type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Shop Sport. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Small JS: toggle mobile menu & set year -->
+  <script>
+    document.querySelector('.mobile-toggle').addEventListener('click', function () {
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+
+    // set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

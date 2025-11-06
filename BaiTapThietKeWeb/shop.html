@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop Sport - Sản phẩm</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/Styles/styles.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa fa-envelope"></i> hello@shopsport.vn</span>
+        <span class="sep">|</span>
+        <span>Miễn phí giao hàng cho đơn trên 1.000.000₫</span>
+      </div>
+      <div class="topbar-right">
+        <div class="socials">
+          <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="youtube"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="auth">
+          <a href="#">Đăng nhập</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-wrap">
+        <!-- nếu có ảnh logo bỏ vào images/logo.png, nếu không thì chữ sẽ hiển thị -->
+        <a href="#" class="logo">
+          <img src="/Images/logo.png" alt="Shop Sport">
+          <span class="logo-text">SHOP <strong>SPORT</strong></span>
+        </a>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+        <li><a href="#">Home</a></li>
+          <li class="active"><a href="#">Shop</a></li>
+          
+          <li class="has-dropdown">
+            <a href="#">Pages <i class="fa fa-caret-down caret"></i></a>
+            <ul class="dropdown">
+              <li><a href="#">Chi tiết sản phẩm</a></li>
+              <li><a href="#">Giỏ hàng</a></li>
+              <li><a href="#">Thanh toán</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="hotline">
+          <i class="fa fa-phone"></i>
+          <div>
+            <div class="small">Hotline</div>
+            <div class="big">0909 999 999</div>
+          </div>
+        </div>
+
+        <div class="cart">
+          <a href="#" aria-label="Giỏ hàng"><i class="fa fa-shopping-bag"></i><span class="cart-count">3</span></a>
+        </div>
+
+        <button class="mobile-toggle" aria-label="Mở menu"><i class="fa fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== SHOP SECTION ===== -->
+  <section class="shop-section">
+    <div class="container" style="display: grid; grid-template-columns: 250px 1fr; gap: 20px; margin-top: 30px;">
+
+      <!-- Sidebar: Danh mục -->
+      <aside class="hero-cats">
+        <button class="cats-toggle"><i class="fa fa-bars"></i> Danh mục sản phẩm</button>
+        <ul class="cats-list">
+          <li><a href="#">Giày thể thao</a></li>
+          <li><a href="#">Áo quần thể thao</a></li>
+          <li><a href="#">Phụ kiện gym</a></li>
+          <li><a href="#">Bóng đá</a></li>
+          <li><a href="#">Cầu lông</a></li>
+          <li><a href="#">Yoga & Fitness</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main content: lưới sản phẩm -->
+      <div>
+        <div class="section-head" style="margin-bottom: 20px;">
+          <h2>Tất cả sản phẩm</h2>
+          <div class="filters">
+            <button class="active">Tất cả</button>
+            <button>Giày</button>
+            <button>Áo</button>
+            <button>Phụ kiện</button>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="pic"><img src="/Images/sp1.jpg" alt="Giày Nike Air Zoom"></div>
+            <h3 class="title">Giày Nike Air Zoom</h3>
+            <div class="price">2.000.000₫</div>
+            <div class="actions">
+              <a href="#" class="btn-outline">Chi tiết</a>
+              <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="pic"><img src="/Images/sp2.jfif" alt="Áo thể thao Adidas Fit"></div>
+            <h3 class="title">Áo thể thao Adidas Fit</h3>
+            <div class="price">850.000₫</div>
+            <div class="actions">
+              <a href="#" class="btn-outline">Chi tiết</a>
+              <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="pic"><img src="/Images/sp3.jpg" alt="Bóng đá FIFA Pro"></div>
+            <h3 class="title">Bóng đá FIFA Pro</h3>
+            <div class="price">590.000₫</div>
+            <div class="actions">
+              <a href="#" class="btn-outline">Chi tiết</a>
+              <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="pic"><img src="/Images/sp4.jpg" alt="Giày chạy bộ Ultra"></div>
+            <h3 class="title">Giày chạy bộ Ultra</h3>
+            <div class="price">1.450.000₫</div>
+            <div class="actions">
+              <a href="#" class="btn-outline">Chi tiết</a>
+              <a href="#" class="btn-primary">Thêm vào giỏ</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="col">
+        <h4>Về Shop Sport</h4>
+        <p>Shop Sport — chuyên đồ thể thao chính hãng: Nike, Adidas, Puma, Under Armour. Miễn phí giao hàng & đổi trả 7 ngày.</p>
+      </div>
+
+      <div class="col">
+        <h4>Liên hệ</h4>
+        <ul class="contact-list">
+          <li><i class="fa fa-map-marker-alt"></i> 123 Đường Thể Thao, TP.HCM</li>
+          <li><i class="fa fa-phone"></i> 0909 999 999</li>
+          <li><i class="fa fa-envelope"></i> hello@shopsport.vn</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h4>Newsletter</h4>
+        <p>Nhận khuyến mãi & sản phẩm mới.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="Nhập email của bạn" />
+          <button class="btn-primary" type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="year"></span> Shop Sport. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    document.querySelector('.mobile-toggle').addEventListener('click', function () {
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

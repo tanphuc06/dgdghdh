@@ -1,0 +1,259 @@
+/* ===== CART PAGE ===== */
+
+.page-hero {
+    background: #f5f5f5;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.page-hero h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.page-hero a {
+    color: #ff6600;
+    text-decoration: none;
+}
+
+/* ===== CART SECTION ===== */
+
+.cart-section {
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.cart-table th,
+.cart-table td {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-table th {
+    background: #fafafa;
+    font-weight: 600;
+}
+
+/* ===== PRODUCT INFO (ảnh + tên xuống dưới) ===== */
+
+.product-info {
+    display: flex;
+    flex-direction: column; /* xếp dọc */
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+}
+
+.product-info img {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.product-name {
+    font-weight: 500;
+    color: #222;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+/* ===== INPUT ===== */
+
+input[type="number"] {
+    width: 60px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* ===== CART SUMMARY ===== */
+
+.cart-summary {
+    align-self: flex-end;
+    width: 320px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.cart-summary h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.cart-summary p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.cart-summary strong {
+    color: #000;
+}
+
+.cart-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-primary {
+    background: #ff6600;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #e65c00;
+}
+
+.btn-secondary {
+    background: #eee;
+    color: #333;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-secondary:hover {
+    background: #ddd;
+}
+/* ===== TỔNG ĐƠN HÀNG (ĐẸP & GỌN) ===== */
+
+.cart-summary {
+    align-self: flex-end;
+    width: 360px;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #ff6600;
+    transition: all 0.3s ease;
+  }
+  
+  .cart-summary:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  }
+  
+  .cart-summary h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #f1f1f1;
+    padding-bottom: 10px;
+  }
+  
+  .cart-summary p {
+    margin: 8px 0;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .cart-summary p span {
+    color: #333;
+  }
+  
+  .cart-summary p strong {
+    color: #000;
+    font-weight: 600;
+  }
+  
+  .cart-summary .total {
+    margin-top: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #ff6600;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+  }
+  
+  .cart-actions {
+    margin-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .cart-actions a {
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+  }
+  
+  .cart-actions .btn-secondary {
+    background: #eee;
+    color: #333;
+  }
+  
+  .cart-actions .btn-secondary:hover {
+    background: #ddd;
+  }
+  
+  .cart-actions .btn-primary {
+    background: #ff6600;
+    color: #fff;
+  }
+  
+  .cart-actions .btn-primary:hover {
+    background: #e65c00;
+  }
+  /* ===== GIỎ HÀNG: CĂN CHỮ DƯỚI ẢNH ===== */
+
+.cart-item td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 20px 10px;
+  }
+  
+  .product-cell {
+    width: 250px;
+  }
+  
+  .product-img-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .product-img-wrap img {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: #222;
+    margin: 0;
+    text-align: center;
+  }
+  
